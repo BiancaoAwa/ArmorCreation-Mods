@@ -28,11 +28,16 @@
 - [awa.sprocket 使用说明](mods/awa.sprocket/awa.sprocket-0.2.1-README.md)
 - [awa.sprocket 更新日志](mods/awa.sprocket/awa.sprocket-0.2.1-CHANGELOG.md)
 
+## 工具
+
+- [Wt2Sprocket 使用说明](tools/Wt2Sprocket/README.md)：把《战争雷霆》受击模型外部装甲面转换为《齿轮星》车辆蓝图。
+
 ## 许可
 
-各模组许可证单独存放：
+各模组与工具许可证单独存放：
 
 - [awa.armor：GPL-3.0-only](mods/awa.armor/LICENSE)
 - [awa.partexpansion：GPL-3.0-only](mods/awa.partexpansion/LICENSE)
 - [awa.partexpansionplus：GPL-3.0-only](mods/awa.partexpansionplus/LICENSE)
 - [awa.sprocket：GPL-3.0-only](mods/awa.sprocket/LICENSE)
+- [Wt2Sprocket：MIT](tools/Wt2Sprocket/LICENSE)
