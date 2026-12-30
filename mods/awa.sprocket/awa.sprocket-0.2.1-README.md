@@ -2,7 +2,6 @@
 
 - 版本：`0.2.1`
 - 作者：Biancao Awa
-- 邮箱：bc_awa@163.com
 - 许可：GPL-3.0-only
 - 适用游戏：`>=0.71.0`
 - 安装：游戏 → MOD 管理器 → 导入 `awa.sprocket-0.2.1.aemod` → 启用 → 重启
