@@ -19,4 +19,6 @@
 
 ## 许可
 
-[GPL-3.0-only](LICENSE)
+各模组许可证单独存放：
+
+- [awa.armor：GPL-3.0-only](mods/awa.armor/LICENSE)
