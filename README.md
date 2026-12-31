@@ -6,7 +6,7 @@
 
 | 模组 | 版本 | 适用游戏版本 | 下载 | 简介 |
 | --- | --- | --- | --- | --- |
-| 阿瓦的模组 · 装甲材料（`awa.armor`） | 0.1.0 | `>=0.71.0` | [awa.armor-0.1.0.aemod](mods/awa.armor/awa.armor-0.1.0.aemod?raw=1) | 53 种装甲材料、4 套复合装甲预设、3 套披挂/附加装甲板预设 |
+| 阿瓦的模组 · 装甲材料（`awa.armor`） | 0.2.0 | `>=0.71.0` | [awa.armor-0.2.0.aemod](mods/awa.armor/awa.armor-0.2.0.aemod?raw=1) | 54 种装甲材料（含基岩 Bedrock）、11 套复合装甲预设、3 套披挂/附加装甲板预设 |
 | 阿瓦的模组 · 零件拓展（`awa.partexpansion`） | 0.1.0 | `>=0.71.0` | [awa.partexpansion-0.1.0.aemod](mods/awa.partexpansion/awa.partexpansion-0.1.0.aemod?raw=1) | 2 套 K1（接触-1）爆反块附加板预设，带自定义外形模型 |
 | 阿瓦的模组 · 零件拓展+（`awa.partexpansionplus`） | 0.1.0 | `>=0.71.0` | [ERA 模型资产](mods/awa.partexpansionplus/assets/era/) | 暂无内容包；提供 12 个 ERA 爆反块 GLB 模型、预览图与贴图 |
 | 阿瓦的模组 · 齿轮星蓝图转田夹星（`awa.sprocket`） | 源码 | — | [转换核心源码](mods/awa.sprocket/cpp/sprocket_to_design.cpp) | 将《齿轮星》车辆蓝图直接转换为《装甲工程师》（田夹星）v34 design JSON 的转换代码（MIT），不含齿轮星素材与 `.aemod` |
@@ -21,8 +21,8 @@
 
 ## 模组文档
 
-- [awa.armor 使用说明](mods/awa.armor/awa.armor-0.1.0-README.md)
-- [awa.armor 更新日志](mods/awa.armor/awa.armor-0.1.0-CHANGELOG.md)
+- [awa.armor 使用说明](mods/awa.armor/awa.armor-0.2.0-README.md)
+- [awa.armor 更新日志](mods/awa.armor/awa.armor-0.2.0-CHANGELOG.md)
 - [awa.armor 打包源](mods/awa.armor/mod/)
 - [awa.partexpansion 使用说明](mods/awa.partexpansion/awa.partexpansion-0.1.0-README.md)
 - [awa.partexpansion 更新日志](mods/awa.partexpansion/awa.partexpansion-0.1.0-CHANGELOG.md)

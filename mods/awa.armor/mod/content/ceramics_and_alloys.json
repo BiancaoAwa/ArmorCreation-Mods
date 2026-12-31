@@ -13,7 +13,7 @@
         0.72,
         0.5
       ],
-      "durability": 0.68
+      "durability": 0.58
     }
   },
   {
@@ -30,7 +30,7 @@
         0.64,
         0.44
       ],
-      "durability": 0.55
+      "durability": 0.5
     }
   },
   {
@@ -47,7 +47,7 @@
         0.72,
         0.5
       ],
-      "durability": 0.66
+      "durability": 0.6
     }
   },
   {
@@ -64,7 +64,7 @@
         0.73,
         0.51
       ],
-      "durability": 0.64
+      "durability": 0.6
     }
   },
   {
@@ -81,7 +81,7 @@
         0.6,
         0.42
       ],
-      "durability": 0.5
+      "durability": 0.4
     }
   },
   {
@@ -98,7 +98,7 @@
         0.66,
         0.43
       ],
-      "durability": 0.62
+      "durability": 0.58
     }
   },
   {
@@ -115,7 +115,7 @@
         0.66,
         0.43
       ],
-      "durability": 0.78
+      "durability": 0.82
     }
   },
   {
@@ -132,7 +132,7 @@
         0.74,
         0.52
       ],
-      "durability": 0.76
+      "durability": 0.86
     }
   },
   {
@@ -149,7 +149,7 @@
         0.8,
         0.58
       ],
-      "durability": 0.54
+      "durability": 0.66
     }
   },
   {
@@ -166,7 +166,7 @@
         0.64,
         0.42
       ],
-      "durability": 0.82
+      "durability": 0.8
     }
   },
   {
@@ -183,7 +183,7 @@
         0.77,
         0.74
       ],
-      "durability": 1.03
+      "durability": 1.05
     }
   },
   {
@@ -200,7 +200,7 @@
         0.77,
         0.74
       ],
-      "durability": 1.06
+      "durability": 1.1
     }
   },
   {
@@ -217,7 +217,7 @@
         0.76,
         0.73
       ],
-      "durability": 1.05
+      "durability": 1.12
     }
   },
   {
@@ -234,7 +234,7 @@
         0.77,
         0.75
       ],
-      "durability": 1.01
+      "durability": 1.02
     }
   },
   {
@@ -268,7 +268,7 @@
         0.8,
         0.78
       ],
-      "durability": 0.96
+      "durability": 0.95
     }
   },
   {
@@ -285,7 +285,7 @@
         0.52,
         0.43
       ],
-      "durability": 0.93
+      "durability": 0.94
     }
   },
   {
@@ -302,7 +302,7 @@
         0.42,
         0.38
       ],
-      "durability": 1.0
+      "durability": 1.02
     }
   },
   {
@@ -319,7 +319,7 @@
         0.43,
         0.39
       ],
-      "durability": 0.98
+      "durability": 1.0
     }
   },
   {
@@ -353,7 +353,7 @@
         0.5,
         0.42
       ],
-      "durability": 0.92
+      "durability": 0.88
     }
   },
   {
@@ -370,7 +370,7 @@
         0.52,
         0.44
       ],
-      "durability": 0.88
+      "durability": 0.84
     }
   },
   {
@@ -387,7 +387,7 @@
         0.5,
         0.33
       ],
-      "durability": 0.84
+      "durability": 0.86
     }
   },
   {
@@ -404,7 +404,7 @@
         0.65,
         0.82
       ],
-      "durability": 0.88
+      "durability": 0.94
     }
   },
   {
@@ -421,7 +421,7 @@
         0.32,
         0.46
       ],
-      "durability": 0.93
+      "durability": 0.92
     }
   },
   {
@@ -438,7 +438,7 @@
         0.44,
         0.5
       ],
-      "durability": 0.86
+      "durability": 0.82
     }
   },
   {
@@ -455,7 +455,7 @@
         0.36,
         0.5
       ],
-      "durability": 0.9
+      "durability": 0.68
     }
   },
   {
@@ -472,7 +472,7 @@
         0.52,
         0.35
       ],
-      "durability": 0.86
+      "durability": 0.88
     }
   }
 ]

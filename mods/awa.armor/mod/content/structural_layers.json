@@ -30,7 +30,7 @@
         0.96,
         1.05
       ],
-      "durability": 0.91
+      "durability": 0.9
     }
   },
   {
@@ -47,7 +47,7 @@
         0.38,
         0.36
       ],
-      "durability": 0.78
+      "durability": 0.7
     }
   },
   {
@@ -64,7 +64,7 @@
         0.12,
         0.22
       ],
-      "durability": 0.9
+      "durability": 0.95
     }
   },
   {
@@ -81,7 +81,7 @@
         0.18,
         0.32
       ],
-      "durability": 0.88
+      "durability": 0.9
     }
   }
 ]
