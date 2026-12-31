@@ -1,0 +1,240 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_603",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 603",
+      "color": "8e9482",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.03,
+        0.99,
+        1.02
+      ],
+      "durability": 1.05
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_617",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 617",
+      "color": "7f8b86",
+      "density_kg_m3": 7870,
+      "protection": [
+        1.05,
+        0.99,
+        1.02
+      ],
+      "durability": 1.04
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_675",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "高硬度装甲钢 675",
+      "color": "6d7f92",
+      "density_kg_m3": 7880,
+      "protection": [
+        1.18,
+        0.97,
+        1.04
+      ],
+      "durability": 0.9
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_gy4",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 GY4",
+      "color": "8a8c7d",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.0,
+        0.98,
+        1.01
+      ],
+      "durability": 1.06
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_616",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 616",
+      "color": "969b82",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.1,
+        0.97,
+        1.01
+      ],
+      "durability": 1.0
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_gy5",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 GY5",
+      "color": "80857a",
+      "density_kg_m3": 7840,
+      "protection": [
+        0.97,
+        0.98,
+        1.0
+      ],
+      "durability": 1.03
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_685_back",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 685",
+      "color": "7a8478",
+      "density_kg_m3": 7860,
+      "protection": [
+        1.13,
+        1.02,
+        1.03
+      ],
+      "durability": 1.12
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_695_applique",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "装甲钢 695",
+      "color": "627381",
+      "density_kg_m3": 7870,
+      "protection": [
+        1.25,
+        0.94,
+        1.02
+      ],
+      "durability": 0.94
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:cast_623",
+    "op": "add",
+    "data": {
+      "base": "core:cast",
+      "name": "铸钢 623",
+      "color": "857e6d",
+      "density_kg_m3": 7800,
+      "protection": [
+        0.92,
+        0.96,
+        0.98
+      ],
+      "durability": 1.06
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:cast_601",
+    "op": "add",
+    "data": {
+      "base": "core:cast",
+      "name": "铸钢 601",
+      "color": "777263",
+      "density_kg_m3": 7800,
+      "protection": [
+        0.96,
+        0.95,
+        0.99
+      ],
+      "durability": 1.0
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_46100",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "高硬度装甲钢 500HB",
+      "color": "5f7186",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.15,
+        0.95,
+        1.05
+      ],
+      "durability": 0.88
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_550hb",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "高硬度装甲钢 550HB",
+      "color": "56697f",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.2,
+        0.94,
+        1.06
+      ],
+      "durability": 0.86
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_46099",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "双硬度装甲钢 46099",
+      "color": "667586",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.35,
+        1.04,
+        1.04
+      ],
+      "durability": 1.02
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:steel_4340",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 4340",
+      "color": "7c8890",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.0,
+        0.98,
+        1.01
+      ],
+      "durability": 1.1
+    }
+  }
+]

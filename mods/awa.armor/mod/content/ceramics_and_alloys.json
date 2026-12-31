@@ -1,0 +1,478 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:alumina_99",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "氧化铝陶瓷 99瓷",
+      "color": "d7c6a3",
+      "density_kg_m3": 3820,
+      "protection": [
+        1.04,
+        0.72,
+        0.5
+      ],
+      "durability": 0.68
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:alumina_95",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "氧化铝陶瓷 95瓷",
+      "color": "c9b28f",
+      "density_kg_m3": 3400,
+      "protection": [
+        0.86,
+        0.64,
+        0.44
+      ],
+      "durability": 0.55
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:corundum_chrome",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "刚玉陶瓷 铬刚玉",
+      "color": "b5836b",
+      "density_kg_m3": 3850,
+      "protection": [
+        1.05,
+        0.72,
+        0.5
+      ],
+      "durability": 0.66
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:corundum_vanadium",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "刚玉陶瓷 钒刚玉",
+      "color": "cdb68e",
+      "density_kg_m3": 3820,
+      "protection": [
+        1.06,
+        0.73,
+        0.51
+      ],
+      "durability": 0.64
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:boron_carbide",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "碳化硼陶瓷 B4C",
+      "color": "3f4448",
+      "density_kg_m3": 2520,
+      "protection": [
+        1.02,
+        0.6,
+        0.42
+      ],
+      "durability": 0.5
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:silicon_carbide",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "碳化硅陶瓷 SiC",
+      "color": "5a6163",
+      "density_kg_m3": 3150,
+      "protection": [
+        1.22,
+        0.66,
+        0.43
+      ],
+      "durability": 0.62
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:silicon_nitride",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "氮化硅陶瓷 Si3N4",
+      "color": "777c72",
+      "density_kg_m3": 3200,
+      "protection": [
+        1.1,
+        0.66,
+        0.43
+      ],
+      "durability": 0.78
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:ceramic_zta",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "氧化铝陶瓷 ZTA",
+      "color": "b8b49b",
+      "density_kg_m3": 4100,
+      "protection": [
+        1.06,
+        0.74,
+        0.52
+      ],
+      "durability": 0.76
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:ceramic_tib2",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "硼化钛陶瓷 TiB2",
+      "color": "6b6f78",
+      "density_kg_m3": 4520,
+      "protection": [
+        1.65,
+        0.8,
+        0.58
+      ],
+      "durability": 0.54
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:ceramic_sialon",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "赛隆陶瓷 SiAlON",
+      "color": "8a8f84",
+      "density_kg_m3": 3200,
+      "protection": [
+        0.98,
+        0.64,
+        0.42
+      ],
+      "durability": 0.82
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:titanium_ti64",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "钛合金 Ti-6Al-4V",
+      "color": "9aa6b0",
+      "density_kg_m3": 4430,
+      "protection": [
+        0.9,
+        0.77,
+        0.74
+      ],
+      "durability": 1.03
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:titanium_ti5111",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "钛合金 Ti-5111",
+      "color": "93a2aa",
+      "density_kg_m3": 4480,
+      "protection": [
+        0.91,
+        0.77,
+        0.74
+      ],
+      "durability": 1.06
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:titanium_ti52",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "钛合金 Ti-5Al-2.5Sn",
+      "color": "a0acb4",
+      "density_kg_m3": 4480,
+      "protection": [
+        0.87,
+        0.76,
+        0.73
+      ],
+      "durability": 1.05
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:titanium_ti6242",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "钛合金 Ti-6242",
+      "color": "8e9aa2",
+      "density_kg_m3": 4540,
+      "protection": [
+        0.92,
+        0.77,
+        0.75
+      ],
+      "durability": 1.01
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:titanium_ti662",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "钛合金 Ti-662",
+      "color": "8897a1",
+      "density_kg_m3": 4540,
+      "protection": [
+        0.94,
+        0.78,
+        0.76
+      ],
+      "durability": 0.98
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:titanium_betac",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "钛合金 Beta-C",
+      "color": "7f8f9b",
+      "density_kg_m3": 4820,
+      "protection": [
+        0.98,
+        0.8,
+        0.78
+      ],
+      "durability": 0.96
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:aluminum_7039",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "铝合金 7039",
+      "color": "aebac2",
+      "density_kg_m3": 2770,
+      "protection": [
+        0.45,
+        0.52,
+        0.43
+      ],
+      "durability": 0.93
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:aluminum_5083",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "铝合金 5083",
+      "color": "b6c2c6",
+      "density_kg_m3": 2660,
+      "protection": [
+        0.32,
+        0.42,
+        0.38
+      ],
+      "durability": 1.0
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:aluminum_5086",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "铝合金 5086",
+      "color": "b2bec3",
+      "density_kg_m3": 2660,
+      "protection": [
+        0.33,
+        0.43,
+        0.39
+      ],
+      "durability": 0.98
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:aluminum_6061",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "铝合金 6061-T6",
+      "color": "aab8bf",
+      "density_kg_m3": 2700,
+      "protection": [
+        0.32,
+        0.46,
+        0.4
+      ],
+      "durability": 0.95
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:aluminum_2024",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "铝合金 2024-T3",
+      "color": "bfc7c4",
+      "density_kg_m3": 2780,
+      "protection": [
+        0.38,
+        0.5,
+        0.42
+      ],
+      "durability": 0.92
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:aluminum_7075",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "铝合金 7075-T6",
+      "color": "c3ccd1",
+      "density_kg_m3": 2810,
+      "protection": [
+        0.4,
+        0.52,
+        0.44
+      ],
+      "durability": 0.88
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:uhmwpe",
+    "op": "add",
+    "data": {
+      "base": "core:fiber",
+      "name": "聚乙烯纤维 UHMWPE",
+      "color": "cfd8da",
+      "density_kg_m3": 970,
+      "protection": [
+        0.42,
+        0.5,
+        0.33
+      ],
+      "durability": 0.84
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:fiberglass_s2",
+    "op": "add",
+    "data": {
+      "base": "core:fiber",
+      "name": "玻璃钢 S-2",
+      "color": "a7b6a0",
+      "density_kg_m3": 2480,
+      "protection": [
+        0.48,
+        0.65,
+        0.82
+      ],
+      "durability": 0.88
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:aramid_laminate",
+    "op": "add",
+    "data": {
+      "base": "core:fiber",
+      "name": "芳纶层压板 Kevlar 49",
+      "color": "c8b47a",
+      "density_kg_m3": 1440,
+      "protection": [
+        0.4,
+        0.32,
+        0.46
+      ],
+      "durability": 0.93
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:fiber_pbo",
+    "op": "add",
+    "data": {
+      "base": "core:fiber",
+      "name": "PBO 纤维 Zylon",
+      "color": "d4c9a8",
+      "density_kg_m3": 1560,
+      "protection": [
+        0.46,
+        0.44,
+        0.5
+      ],
+      "durability": 0.86
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:fiber_carbon_t300",
+    "op": "add",
+    "data": {
+      "base": "core:fiber",
+      "name": "碳纤维复合材料 T300",
+      "color": "4a4f55",
+      "density_kg_m3": 1600,
+      "protection": [
+        0.32,
+        0.36,
+        0.5
+      ],
+      "durability": 0.9
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:fiber_dyneema_sk78",
+    "op": "add",
+    "data": {
+      "base": "core:fiber",
+      "name": "聚乙烯纤维 Dyneema SK78",
+      "color": "c6d2d4",
+      "density_kg_m3": 970,
+      "protection": [
+        0.44,
+        0.52,
+        0.35
+      ],
+      "durability": 0.86
+    }
+  }
+]

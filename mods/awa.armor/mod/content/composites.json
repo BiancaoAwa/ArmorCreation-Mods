@@ -1,0 +1,86 @@
+[
+  {
+    "type": "composite",
+    "id": "awa.armor:t64_early_base",
+    "op": "add",
+    "data": {
+      "name": "T-64/T-72/T-80 早期复合层",
+      "shell_mm": 0,
+      "layers": [
+        {
+          "material": "awa.armor:textolite",
+          "thickness_mm": 105
+        },
+        {
+          "material": "awa.armor:rha",
+          "thickness_mm": 20
+        }
+      ]
+    }
+  },
+  {
+    "type": "composite",
+    "id": "awa.armor:t64bv_1983_base",
+    "op": "add",
+    "data": {
+      "name": "T-64BV 1983 复合层",
+      "shell_mm": 0,
+      "layers": [
+        {
+          "material": "awa.armor:textolite",
+          "thickness_mm": 35
+        },
+        {
+          "material": "awa.armor:hha",
+          "thickness_mm": 30
+        },
+        {
+          "material": "awa.armor:textolite",
+          "thickness_mm": 35
+        },
+        {
+          "material": "awa.armor:rha",
+          "thickness_mm": 45
+        }
+      ]
+    }
+  },
+  {
+    "type": "composite",
+    "id": "awa.armor:t80_base",
+    "op": "add",
+    "data": {
+      "name": "T-80 复合层",
+      "shell_mm": 0,
+      "layers": [
+        {
+          "material": "awa.armor:textolite",
+          "thickness_mm": 100
+        },
+        {
+          "material": "awa.armor:hha",
+          "thickness_mm": 45
+        }
+      ]
+    }
+  },
+  {
+    "type": "composite",
+    "id": "awa.armor:t62b_167m_base",
+    "op": "add",
+    "data": {
+      "name": "T-62B 167M 复合层",
+      "shell_mm": 0,
+      "layers": [
+        {
+          "material": "awa.armor:textolite",
+          "thickness_mm": 110
+        },
+        {
+          "material": "awa.armor:rha",
+          "thickness_mm": 30
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:typical_nera_50",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "典型NERA 面密度50",
+      "color": "b58a55",
+      "density_kg_m3": 1429,
+      "protection": [
+        0.18,
+        0.91,
+        0.18
+      ],
+      "durability": 0.7
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:typical_nera_80",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "典型NERA 面密度80",
+      "color": "b58a55",
+      "density_kg_m3": 2286,
+      "protection": [
+        0.3,
+        1.34,
+        0.29
+      ],
+      "durability": 0.75
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:typical_nera_100",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "典型NERA 面密度100",
+      "color": "b58a55",
+      "density_kg_m3": 2857,
+      "protection": [
+        0.39,
+        1.53,
+        0.36
+      ],
+      "durability": 0.78
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:typical_nera_120",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "典型NERA 面密度120",
+      "color": "b58a55",
+      "density_kg_m3": 3429,
+      "protection": [
+        0.48,
+        1.66,
+        0.44
+      ],
+      "durability": 0.82
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:typical_nera_150",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "典型NERA 面密度150",
+      "color": "b58a55",
+      "density_kg_m3": 4286,
+      "protection": [
+        0.63,
+        1.8,
+        0.55
+      ],
+      "durability": 0.87
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:typical_nera_200",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "典型NERA 面密度200",
+      "color": "b58a55",
+      "density_kg_m3": 5714,
+      "protection": [
+        0.87,
+        2.04,
+        0.73
+      ],
+      "durability": 0.95
+    }
+  }
+]

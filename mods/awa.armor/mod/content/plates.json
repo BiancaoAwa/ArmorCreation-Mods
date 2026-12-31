@@ -1,0 +1,35 @@
+[
+  {
+    "type": "plate",
+    "id": "awa.armor:plate_695",
+    "op": "add",
+    "data": {
+      "name": "披挂装甲板 695 20mm",
+      "width_m": 1.8,
+      "height_m": 1.4,
+      "thickness_mm": 20
+    }
+  },
+  {
+    "type": "plate",
+    "id": "awa.armor:plate_685",
+    "op": "add",
+    "data": {
+      "name": "复合背板 685 30mm",
+      "width_m": 2.0,
+      "height_m": 1.5,
+      "thickness_mm": 30
+    }
+  },
+  {
+    "type": "plate",
+    "id": "awa.armor:plate_616",
+    "op": "add",
+    "data": {
+      "name": "轻型附加板 616 12mm",
+      "width_m": 1.5,
+      "height_m": 1.2,
+      "thickness_mm": 12
+    }
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:rha",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "装甲钢 RHA",
+      "color": "818181",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "durability": 1.0
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:hha",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "高硬度装甲钢 HHA",
+      "color": "4d4d4d",
+      "density_kg_m3": 7850,
+      "protection": [
+        1.14,
+        0.96,
+        1.05
+      ],
+      "durability": 0.91
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:textolite",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "层压板 Textolite",
+      "color": "ecab36",
+      "density_kg_m3": 1350,
+      "protection": [
+        0.12,
+        0.38,
+        0.36
+      ],
+      "durability": 0.78
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:rubber",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "橡胶板 Rubber",
+      "color": "e30026",
+      "density_kg_m3": 1200,
+      "protection": [
+        0.05,
+        0.12,
+        0.22
+      ],
+      "durability": 0.9
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:radiation_lining",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "辐射防护衬里 BPE",
+      "color": "a7a401",
+      "density_kg_m3": 1000,
+      "protection": [
+        0.07,
+        0.18,
+        0.32
+      ],
+      "durability": 0.88
+    }
+  }
+]
