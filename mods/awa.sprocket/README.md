@@ -8,16 +8,14 @@
 - 输出《装甲工程师》v34 design JSON。
 - 不包含《齿轮星》游戏文件、模组包、模型、贴图或其他第三方素材。
 
-## 构建
+## 编译
 
-需要支持 C++17 的 MSVC 工具链（Visual Studio 2022 x64）。
-
-在 `cpp/` 目录运行 `build.bat`，生成 `cpp/build/sprocket_to_design.exe`。
+使用支持 C++17 的 C++ 编译器编译 `cpp/sprocket_to_design.cpp`（包含同目录头文件）即可。
 
 ## 使用
 
 ```powershell
-cpp\build\sprocket_to_design.exe "<vehicle>.blueprint" -o out\design.json
+sprocket_to_design.exe "<vehicle>.blueprint" -o out\design.json
 ```
 
 常用参数：
@@ -32,16 +30,12 @@ cpp\build\sprocket_to_design.exe "<vehicle>.blueprint" -o out\design.json
 - `--info-out <file>`：写出转换信息 JSON。
 - `--force`：覆盖已有输出。
 
-`tools/sprocket_to_design.py` 提供调用该可执行文件的 Python 封装函数 `convert()`。
-
 ## 目录
 
 - `cpp/sprocket_to_design.cpp`：转换入口、蓝图解析与 design 组装。
 - `cpp/geom.hpp`：向量、矩阵与几何计算。
 - `cpp/clean.hpp`：共面清理与网格处理。
 - `cpp/json.hpp`：JSON 读写。
-- `cpp/build.bat`：MSVC 构建脚本。
-- `tools/sprocket_to_design.py`：Python 封装。
 - `docs/Flow.md`：目录结构、产物与已知缺口。
 
 ## 许可
