@@ -8,14 +8,14 @@
 | --- | --- | --- | --- | --- |
 | 阿瓦的模组 · 装甲材料（`awa.armor`） | 0.1.0 | `>=0.71.0` | [awa.armor-0.1.0.aemod](mods/awa.armor/awa.armor-0.1.0.aemod?raw=1) | 53 种装甲材料、4 套复合装甲预设、3 套披挂/附加装甲板预设 |
 | 阿瓦的模组 · 零件拓展（`awa.partexpansion`） | 0.1.0 | `>=0.71.0` | [awa.partexpansion-0.1.0.aemod](mods/awa.partexpansion/awa.partexpansion-0.1.0.aemod?raw=1) | 2 套 K1（接触-1）爆反块附加板预设，带自定义外形模型 |
-| 阿瓦的模组 · 零件拓展+（`awa.partexpansionplus`） | 0.1.0 | `>=0.71.0` | [awa.partexpansionplus-0.1.0.aemod](mods/awa.partexpansionplus/awa.partexpansionplus-0.1.0.aemod?raw=1) | 零件拓展的 API 2 扩展（空壳包） |
+| 阿瓦的模组 · 零件拓展+（`awa.partexpansionplus`） | 0.1.0 | `>=0.71.0` | [ERA 模型资产](mods/awa.partexpansionplus/assets/era/) | 暂无内容包；提供 12 个 ERA 爆反块 GLB 模型、预览图与贴图 |
 | 阿瓦的模组 · 齿轮星数据兼容（`awa.sprocket`） | 0.2.1 | `>=0.71.0` | [awa.sprocket-0.2.1.aemod](mods/awa.sprocket/awa.sprocket-0.2.1.aemod?raw=1) | 6 个发动机、6 个悬挂、254 个装饰件、1 个车组外观 |
 
 ## 安装
 
 游戏 → MOD 管理器 → 导入 `.aemod` → 启用 → 重启。
 
-零件拓展+ 依赖零件拓展 `>=0.1.0`，两者须同时安装并启用。
+零件拓展+ 当前没有内容包，暂不提供 `.aemod` 下载，仅提供 ERA 模型资产。
 
 ## 模组文档
 
