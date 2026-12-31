@@ -9,13 +9,15 @@
 | 阿瓦的模组 · 装甲材料（`awa.armor`） | 0.1.0 | `>=0.71.0` | [awa.armor-0.1.0.aemod](mods/awa.armor/awa.armor-0.1.0.aemod?raw=1) | 53 种装甲材料、4 套复合装甲预设、3 套披挂/附加装甲板预设 |
 | 阿瓦的模组 · 零件拓展（`awa.partexpansion`） | 0.1.0 | `>=0.71.0` | [awa.partexpansion-0.1.0.aemod](mods/awa.partexpansion/awa.partexpansion-0.1.0.aemod?raw=1) | 2 套 K1（接触-1）爆反块附加板预设，带自定义外形模型 |
 | 阿瓦的模组 · 零件拓展+（`awa.partexpansionplus`） | 0.1.0 | `>=0.71.0` | [ERA 模型资产](mods/awa.partexpansionplus/assets/era/) | 暂无内容包；提供 12 个 ERA 爆反块 GLB 模型、预览图与贴图 |
-| 阿瓦的模组 · 齿轮星数据兼容（`awa.sprocket`） | 0.2.1 | `>=0.71.0` | [awa.sprocket-0.2.1.aemod](mods/awa.sprocket/awa.sprocket-0.2.1.aemod?raw=1) | 6 个发动机、6 个悬挂、254 个装饰件、1 个车组外观 |
+| 阿瓦的模组 · 齿轮星装甲面转换（`awa.sprocket`） | 源码 | — | [转换代码说明](mods/awa.sprocket/README.md) | 装甲面转换代码（MIT）：把《战争雷霆》受击模型外部装甲面转换为《齿轮星》车辆蓝图，不含齿轮星素材与 `.aemod` |
 
 ## 安装
 
 游戏 → MOD 管理器 → 导入 `.aemod` → 启用 → 重启。
 
 零件拓展+ 当前没有内容包，暂不提供 `.aemod` 下载，仅提供 ERA 模型资产。
+
+`awa.sprocket` 为源码工具，按说明在本地运行，不通过 MOD 管理器安装。
 
 ## 模组文档
 
@@ -25,14 +27,14 @@
 - [awa.partexpansion 更新日志](mods/awa.partexpansion/awa.partexpansion-0.1.0-CHANGELOG.md)
 - [awa.partexpansionplus 使用说明](mods/awa.partexpansionplus/awa.partexpansionplus-0.1.0-README.md)
 - [awa.partexpansionplus 更新日志](mods/awa.partexpansionplus/awa.partexpansionplus-0.1.0-CHANGELOG.md)
-- [awa.sprocket 使用说明](mods/awa.sprocket/awa.sprocket-0.2.1-README.md)
-- [awa.sprocket 更新日志](mods/awa.sprocket/awa.sprocket-0.2.1-CHANGELOG.md)
+- [awa.sprocket 使用说明](mods/awa.sprocket/README.md)
+- [awa.sprocket 更新日志](mods/awa.sprocket/CHANGELOG.md)
 
 ## 许可
 
-各模组许可证单独存放：
+各模组与工具许可证单独存放：
 
 - [awa.armor：GPL-3.0-only](mods/awa.armor/LICENSE)
 - [awa.partexpansion：GPL-3.0-only](mods/awa.partexpansion/LICENSE)
 - [awa.partexpansionplus：GPL-3.0-only](mods/awa.partexpansionplus/LICENSE)
-- [awa.sprocket：GPL-3.0-only](mods/awa.sprocket/LICENSE)
+- [awa.sprocket：MIT](mods/awa.sprocket/LICENSE)
