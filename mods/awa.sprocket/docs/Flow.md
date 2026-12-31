@@ -9,8 +9,6 @@ flowchart TD
         Geom["cpp/geom.hpp<br/>vectors, matrices, geometry helpers"]
         Clean["cpp/clean.hpp<br/>coplanar cleanup and mesh processing"]
         Json["cpp/json.hpp<br/>JSON reader and writer"]
-        Build["cpp/build.bat<br/>MSVC build script"]
-        Wrapper["tools/sprocket_to_design.py<br/>Python wrapper"]
         Docs["README.md, CHANGELOG.md, LICENSE, docs/Flow.md"]
     end
 
@@ -19,8 +17,7 @@ flowchart TD
         Frames["out/game_frames/<name>.json<br/>optional optics mount cache"]
     end
 
-    subgraph BuildOutputs[Generated artifacts - ignored by git]
-        Exe(["cpp/build/sprocket_to_design.exe"])
+    subgraph GeneratedOutputs[Generated artifacts - ignored by git]
         Design(["design JSON output"])
         Info(["conversion info JSON"])
     end
@@ -33,8 +30,6 @@ flowchart TD
     Main --> Geom
     Main --> Clean
     Main --> Json
-    Build --> Exe
-    Wrapper --> Exe
     Main --> BP
     Main --> Frames
     Main --> Design
@@ -45,7 +40,7 @@ flowchart TD
 
 ## Build products
 
-No build artifact is committed to the repository. `cpp/build.bat` builds `cpp/build/sprocket_to_design.exe`, which is ignored by git. Running the converter writes the selected design JSON and optional info JSON; output directories are ignored by git. Build output is removed by deleting `cpp/build/` and `build/`.
+The repository contains only source code, with no build script or compiled artifacts committed. Compiling `cpp/sprocket_to_design.cpp` with a C++17 compiler produces an executable outside the repository; running it writes the selected design JSON and optional info JSON. Output directories and build directories are ignored by git.
 
 ## Pending features
 
