@@ -1,0 +1,36 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:molybdenum_tzm",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "钼合金 TZM",
+      "color": "6f737a",
+      "density_kg_m3": 10200,
+      "protection": [
+        1.13,
+        1.14,
+        0.98
+      ],
+      "durability": 0.72
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:tantalum_ta10w",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "钽合金 Ta-10W",
+      "color": "5f5c64",
+      "density_kg_m3": 16600,
+      "protection": [
+        1.4,
+        1.45,
+        1.14
+      ],
+      "durability": 1.08
+    }
+  }
+]

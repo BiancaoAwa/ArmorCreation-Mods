@@ -282,7 +282,7 @@
       "density_kg_m3": 2770,
       "protection": [
         0.45,
-        0.52,
+        0.59,
         0.43
       ],
       "durability": 0.94
@@ -299,7 +299,7 @@
       "density_kg_m3": 2660,
       "protection": [
         0.32,
-        0.42,
+        0.58,
         0.38
       ],
       "durability": 1.02
@@ -316,7 +316,7 @@
       "density_kg_m3": 2660,
       "protection": [
         0.33,
-        0.43,
+        0.58,
         0.39
       ],
       "durability": 1.0
@@ -333,7 +333,7 @@
       "density_kg_m3": 2700,
       "protection": [
         0.32,
-        0.46,
+        0.59,
         0.4
       ],
       "durability": 0.95
@@ -350,7 +350,7 @@
       "density_kg_m3": 2780,
       "protection": [
         0.38,
-        0.5,
+        0.6,
         0.42
       ],
       "durability": 0.88
@@ -367,7 +367,7 @@
       "density_kg_m3": 2810,
       "protection": [
         0.4,
-        0.52,
+        0.6,
         0.44
       ],
       "durability": 0.84
@@ -473,6 +473,40 @@
         0.35
       ],
       "durability": 0.88
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:ceramic_tic",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "碳化钛陶瓷 TiC",
+      "color": "5f6468",
+      "density_kg_m3": 4930,
+      "protection": [
+        1.46,
+        0.74,
+        0.52
+      ],
+      "durability": 0.6
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:magnesium_az31b",
+    "op": "add",
+    "data": {
+      "base": "core:aluminum",
+      "name": "镁合金 AZ31B",
+      "color": "c8c4b6",
+      "density_kg_m3": 1770,
+      "protection": [
+        0.21,
+        0.47,
+        0.25
+      ],
+      "durability": 0.86
     }
   }
 ]

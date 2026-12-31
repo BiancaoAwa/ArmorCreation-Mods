@@ -1,0 +1,138 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:du_075ti",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "贫铀合金 DU-0.75Ti",
+      "color": "5c6264",
+      "density_kg_m3": 18600,
+      "protection": [
+        1.62,
+        1.54,
+        1.26
+      ],
+      "durability": 1.05
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:du_2mo",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "贫铀合金 DU-2Mo",
+      "color": "52595d",
+      "density_kg_m3": 17800,
+      "protection": [
+        1.55,
+        1.51,
+        1.22
+      ],
+      "durability": 1.12
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:wha_90",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "钨重合金 90W",
+      "color": "6e7378",
+      "density_kg_m3": 17000,
+      "protection": [
+        1.38,
+        1.47,
+        1.12
+      ],
+      "durability": 1.1
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:wha_93",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "钨重合金 93W",
+      "color": "62676c",
+      "density_kg_m3": 17700,
+      "protection": [
+        1.46,
+        1.5,
+        1.16
+      ],
+      "durability": 0.98
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:wha_95",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "钨重合金 95W",
+      "color": "555a5f",
+      "density_kg_m3": 18000,
+      "protection": [
+        1.52,
+        1.51,
+        1.19
+      ],
+      "durability": 0.82
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:wha_97",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "钨重合金 97W",
+      "color": "484d52",
+      "density_kg_m3": 18600,
+      "protection": [
+        1.58,
+        1.54,
+        1.22
+      ],
+      "durability": 0.64
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:wcu_80",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "钨铜合金 W-20Cu",
+      "color": "92715a",
+      "density_kg_m3": 15500,
+      "protection": [
+        1.24,
+        1.41,
+        1.1
+      ],
+      "durability": 0.76
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:wc_co",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "碳化钨硬质合金 WC-8Co",
+      "color": "353a3e",
+      "density_kg_m3": 14600,
+      "protection": [
+        1.74,
+        1.36,
+        0.78
+      ],
+      "durability": 0.64
+    }
+  }
+]

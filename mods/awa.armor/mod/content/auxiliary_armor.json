@@ -1,0 +1,36 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:aluminum_foam",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "泡沫铝 夹芯",
+      "color": "b6bdc1",
+      "density_kg_m3": 550,
+      "protection": [
+        0.05,
+        0.11,
+        0.16
+      ],
+      "durability": 0.9
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:polycarbonate_pc",
+    "op": "add",
+    "data": {
+      "base": "core:elastic",
+      "name": "聚碳酸酯 PC",
+      "color": "c7d5d9",
+      "density_kg_m3": 1200,
+      "protection": [
+        0.18,
+        0.26,
+        0.24
+      ],
+      "durability": 0.96
+    }
+  }
+]

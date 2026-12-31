@@ -236,5 +236,39 @@
       ],
       "durability": 1.12
     }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:maraging_18ni300",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "马氏体时效钢 18Ni300",
+      "color": "7b8892",
+      "density_kg_m3": 8000,
+      "protection": [
+        1.28,
+        0.99,
+        1.03
+      ],
+      "durability": 0.96
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:hadfield_mn13",
+    "op": "add",
+    "data": {
+      "base": "core:rolled",
+      "name": "高锰奥氏体钢 Hadfield",
+      "color": "8a8f86",
+      "density_kg_m3": 7850,
+      "protection": [
+        0.94,
+        0.99,
+        1.05
+      ],
+      "durability": 1.16
+    }
   }
 ]

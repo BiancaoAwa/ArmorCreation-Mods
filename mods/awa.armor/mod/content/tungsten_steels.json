@@ -1,0 +1,70 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:tungsten_steel_10w",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "含钨合金钢 10W",
+      "color": "7c867e",
+      "density_kg_m3": 8430,
+      "protection": [
+        1.08,
+        1.04,
+        1.03
+      ],
+      "durability": 1.06
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:tungsten_steel_20w",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "高密度含钨钢 20W",
+      "color": "6c7880",
+      "density_kg_m3": 9080,
+      "protection": [
+        1.2,
+        1.08,
+        1.05
+      ],
+      "durability": 0.98
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:tungsten_steel_30w",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "高密度含钨钢 30W",
+      "color": "5e6c76",
+      "density_kg_m3": 9850,
+      "protection": [
+        1.32,
+        1.12,
+        1.07
+      ],
+      "durability": 0.86
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:tungsten_steel_40w",
+    "op": "add",
+    "data": {
+      "base": "core:hard",
+      "name": "高密度含钨钢 40W",
+      "color": "52616d",
+      "density_kg_m3": 10700,
+      "protection": [
+        1.46,
+        1.17,
+        1.09
+      ],
+      "durability": 0.7
+    }
+  }
+]

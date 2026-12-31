@@ -1,0 +1,53 @@
+[
+  {
+    "type": "armor",
+    "id": "awa.armor:ballistic_glass",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "防弹玻璃 多层夹层",
+      "color": "b9d4da",
+      "density_kg_m3": 2450,
+      "protection": [
+        0.34,
+        0.42,
+        0.28
+      ],
+      "durability": 0.56
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:spinel_mgal2o4",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "透明陶瓷 尖晶石 MgAl2O4",
+      "color": "c6d6d8",
+      "density_kg_m3": 3580,
+      "protection": [
+        0.86,
+        0.62,
+        0.42
+      ],
+      "durability": 0.6
+    }
+  },
+  {
+    "type": "armor",
+    "id": "awa.armor:alon",
+    "op": "add",
+    "data": {
+      "base": "core:ceramic",
+      "name": "透明陶瓷 氧氮化铝 AlON",
+      "color": "bfd0d3",
+      "density_kg_m3": 3710,
+      "protection": [
+        0.98,
+        0.68,
+        0.46
+      ],
+      "durability": 0.68
+    }
+  }
+]
