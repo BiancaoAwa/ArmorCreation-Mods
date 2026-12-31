@@ -1,56 +1,49 @@
 # awa.sprocket
 
-Armor face conversion code for War Thunder ground-vehicle hit models to Sprocket vehicle blueprints using freeform plate structures.
+《齿轮星》（Sprocket）车辆蓝图 → 《装甲工程师》（ArmorCreation，田夹星）v34 design JSON 转换器。
 
-## Scope
+## 范围
 
-- Converts only exterior armour damage-model groups: `hull`, `turret`, `mask`, `body_shields`, and add-on armour groups (composite, ERA, grille, screens, and submodule add-on armour).
-- Does not convert module hitboxes such as ammo, crew, power block, fuel tanks, optics, gun, tracks, chassis, or turret-drive equipment.
-- Keeps War Thunder armour thickness and material on the outermost visible armour faces. Non-outer faces default to 1 mm.
-- Keeps every original War Thunder vertex, snaps vertices to a 1 mm grid, flips winding outward, and writes meshes with 30 degree smooth angle and point-normal corner mode.
-- Does not include War Thunder game files, extracted assets, mod packages, or generated blueprints.
+- 读取《齿轮星》车辆 `.blueprint`，转换车体/炮塔结构、装甲板、行走系、部件与观瞄挂点。
+- 输出《装甲工程师》v34 design JSON。
+- 不包含《齿轮星》游戏文件、模组包、模型、贴图或其他第三方素材。
 
-## Requirements
+## 构建
 
-- Python 3.10 or newer.
-- `zstandard`.
-- War Thunder game files containing tank `.grp` files (under `client/content/base/res/tanks` or `content/base/res/tanks`), plus an offline layout with unit `.blk` files, VROMFS/BLK reader sources, and the BLK dictionary archive when BLK decoding is used by `wt_extract/wt_hitmodel.py`.
-- Dagor-Asset-Explorer sources providing `extract_collision_v3.py` for V3 collision resource parsing.
-- Pre-generated index files at `out/wt_dm_index.json` and `out/wt_hitmodel_inventory.json` relative to this `awa.sprocket` directory.
+需要支持 C++17 的 MSVC 工具链（Visual Studio 2022 x64）。
 
-Configure external paths through environment variables:
+在 `cpp/` 目录运行 `build.bat`，生成 `cpp/build/sprocket_to_design.exe`。
 
-| Variable | Purpose |
-| --- | --- |
-| `WT_ROOT` | War Thunder root containing tank `.grp` files under `client/content/base/res/tanks` or `content/base/res/tanks`; BLK decoding expects the offline `work/` and `tools/` layout. |
-| `DAE_SRC` | Directory containing `extract_collision_v3.py`. |
-| `DAE_SITE` | Optional `site-packages` directory that provides `zstandard` and other parser dependencies. |
-
-## Usage
+## 使用
 
 ```powershell
-$env:WT_ROOT = "<offline-wt-root>"
-$env:DAE_SRC = "<dagor-asset-explorer-src>"
-$env:DAE_SITE = "<dagor-asset-explorer-site-packages>"
-
-python sprocket_bridge/wt2sprocket.py --list-codes
-python sprocket_bridge/wt2sprocket.py germ_pzkpfw_vi_ausf_h1_tiger
-python sprocket_bridge/wt2sprocket.py germ_pzkpfw_vi_ausf_h1_tiger --out out/sprocket_wt --standalone
-python sprocket_bridge/wt2sprocket.py --all --dry-run
+cpp\build\sprocket_to_design.exe "<vehicle>.blueprint" -o out\design.json
 ```
 
-Run the commands from the `awa.sprocket` directory. Outputs are written to `out/sprocket_wt` by default:
+常用参数：
 
-- `Vehicles/WT_<code>.blueprint`: Sprocket vehicle blueprint.
-- `WT_<code>.manifest.toml`: conversion manifest with source facts, geometry policy, and skipped nodes.
-- `Plate Structures/<vehicle>/<node>.blueprint`: per-node plate structure blueprints when `--standalone` is set.
+- `-o <file>`：输出 design JSON。
+- `--name <name>`：指定载具名。
+- `--align keep-xz|raw`：水平对齐方式，默认 `keep-xz`。
+- `--planar-tol <value>`：共面判定容差，默认 `0.0005`。
+- `--material <name>`：默认材料，可选 `rolled`、`cast`、`ceramic`、`composite`、`fiber`、`aluminum`、`elastic`、`air`、`space`、`shell`，默认 `rolled`。
+- `--joint <value>`：关节参数。
+- `--frames-dir <dir>`：观瞄挂点使用的游戏 frames 缓存目录，默认 `out/game_frames/`；缺少缓存时跳过观瞄挂点并写入警告。
+- `--info-out <file>`：写出转换信息 JSON。
+- `--force`：覆盖已有输出。
 
-## Directory layout
+`tools/sprocket_to_design.py` 提供调用该可执行文件的 Python 封装函数 `convert()`。
 
-- `sprocket_bridge/wt2sprocket.py`: armour face classification, mesh cleanup, blueprint assembly, and CLI.
-- `wt_extract/wt_hitmodel.py`: damage-model flattening and collision resource loading.
-- `docs/Flow.md`: directory structure, generated artifacts, and known gaps.
+## 目录
 
-## License
+- `cpp/sprocket_to_design.cpp`：转换入口、蓝图解析与 design 组装。
+- `cpp/geom.hpp`：向量、矩阵与几何计算。
+- `cpp/clean.hpp`：共面清理与网格处理。
+- `cpp/json.hpp`：JSON 读写。
+- `cpp/build.bat`：MSVC 构建脚本。
+- `tools/sprocket_to_design.py`：Python 封装。
+- `docs/Flow.md`：目录结构、产物与已知缺口。
 
-MIT. See [LICENSE](LICENSE).
+## 许可
+
+MIT。见 [LICENSE](LICENSE)。
