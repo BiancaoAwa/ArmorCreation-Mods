@@ -1,0 +1,708 @@
+{
+  "mod": "awa.partexpansionplus",
+  "purpose": "Standalone ERA module assets (not API 2 content)",
+  "coordinate_system": "glTF: x=width, y=height, z=thickness, front=+Z, centred",
+  "nodes": [
+    "Exterior",
+    "Spent",
+    "Trace"
+  ],
+  "assets": [
+    {
+      "asset_id": "ERA_K1",
+      "name": "Kontakt-1（接触-1）",
+      "size_m": [
+        0.32,
+        0.2,
+        0.078
+      ],
+      "mass_kg": 7.4,
+      "files": {
+        "model": "ERA_K1.glb",
+        "sha256": "7725857bb3adb87694b9276d77f48ecb687735c21f116d83998415088f920b56",
+        "bytes": 3474300
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 3758,
+          "bounds_min": [
+            -0.157,
+            -0.0969,
+            -0.0386
+          ],
+          "bounds_max": [
+            0.1569,
+            0.0969,
+            0.0333
+          ]
+        },
+        "Spent": {
+          "tris": 2762,
+          "bounds_min": [
+            -0.1514,
+            -0.0939,
+            -0.0362
+          ],
+          "bounds_max": [
+            0.1514,
+            0.0939,
+            0.0213
+          ]
+        },
+        "Trace": {
+          "tris": 552,
+          "bounds_min": [
+            -0.157,
+            -0.097,
+            -0.039
+          ],
+          "bounds_max": [
+            0.157,
+            0.097,
+            0.0386
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_K5",
+      "name": "Kontakt-5（接触-5）",
+      "size_m": [
+        0.43,
+        0.26,
+        0.111
+      ],
+      "mass_kg": 18.0,
+      "files": {
+        "model": "ERA_K5.glb",
+        "sha256": "3d37b76bdb8545104b4733cdf72863b76f29375f08d7e7c19ccfdb79a2482cbb",
+        "bytes": 3628640
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 7726,
+          "bounds_min": [
+            -0.212,
+            -0.127,
+            -0.0551
+          ],
+          "bounds_max": [
+            0.212,
+            0.127,
+            0.0485
+          ]
+        },
+        "Spent": {
+          "tris": 2762,
+          "bounds_min": [
+            -0.2041,
+            -0.1226,
+            -0.0516
+          ],
+          "bounds_max": [
+            0.212,
+            0.1226,
+            0.033
+          ]
+        },
+        "Trace": {
+          "tris": 552,
+          "bounds_min": [
+            -0.212,
+            -0.127,
+            -0.0555
+          ],
+          "bounds_max": [
+            0.212,
+            0.127,
+            0.0549
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_RLK",
+      "name": "Relikt（化石）",
+      "size_m": [
+        0.52,
+        0.3,
+        0.144
+      ],
+      "mass_kg": 28.5,
+      "files": {
+        "model": "ERA_RLK.glb",
+        "sha256": "39257f9c169b5c2ac13ed668a7e6256bec0268d37b1ec3dbdd89ce55b2ecdb13",
+        "bytes": 3652680
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 7946,
+          "bounds_min": [
+            -0.257,
+            -0.147,
+            -0.0716
+          ],
+          "bounds_max": [
+            0.257,
+            0.147,
+            0.0713
+          ]
+        },
+        "Spent": {
+          "tris": 2714,
+          "bounds_min": [
+            -0.248,
+            -0.1418,
+            -0.068
+          ],
+          "bounds_max": [
+            0.257,
+            0.1418,
+            0.0449
+          ]
+        },
+        "Trace": {
+          "tris": 552,
+          "bounds_min": [
+            -0.257,
+            -0.147,
+            -0.072
+          ],
+          "bounds_max": [
+            0.257,
+            0.147,
+            0.0713
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_ARAT_I",
+      "name": "ARAT I（M19）",
+      "size_m": [
+        0.46,
+        0.29,
+        0.116
+      ],
+      "mass_kg": 15.8,
+      "files": {
+        "model": "ERA_ARAT_I.glb",
+        "sha256": "7f63355348758c10ff01adcb1c6ae0a2fb5ae74013b4c8e84a842d746fd42c1d",
+        "bytes": 3800788
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 9962,
+          "bounds_min": [
+            -0.227,
+            -0.142,
+            -0.0576
+          ],
+          "bounds_max": [
+            0.227,
+            0.142,
+            0.0536
+          ]
+        },
+        "Spent": {
+          "tris": 2704,
+          "bounds_min": [
+            -0.2264,
+            -0.137,
+            -0.054
+          ],
+          "bounds_max": [
+            0.2184,
+            0.137,
+            0.0374
+          ]
+        },
+        "Trace": {
+          "tris": 552,
+          "bounds_min": [
+            -0.227,
+            -0.142,
+            -0.058
+          ],
+          "bounds_max": [
+            0.227,
+            0.142,
+            0.0574
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_ARAT_II",
+      "name": "ARAT II（M32）",
+      "size_m": [
+        0.46,
+        0.34,
+        0.153
+      ],
+      "mass_kg": 21.6,
+      "files": {
+        "model": "ERA_ARAT_II.glb",
+        "sha256": "641d264ff677b54412f93247dc60184355388cc213fc4ce1f810263dbb23e642",
+        "bytes": 3833328
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 10648,
+          "bounds_min": [
+            -0.227,
+            -0.167,
+            -0.0761
+          ],
+          "bounds_max": [
+            0.2269,
+            0.167,
+            0.0715
+          ]
+        },
+        "Spent": {
+          "tris": 2618,
+          "bounds_min": [
+            -0.227,
+            -0.1609,
+            -0.0725
+          ],
+          "bounds_max": [
+            0.2184,
+            0.1609,
+            0.0471
+          ]
+        },
+        "Trace": {
+          "tris": 552,
+          "bounds_min": [
+            -0.227,
+            -0.167,
+            -0.0765
+          ],
+          "bounds_max": [
+            0.227,
+            0.167,
+            0.0757
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_NOZH",
+      "name": "利刃",
+      "size_m": [
+        0.55,
+        0.29,
+        0.092
+      ],
+      "mass_kg": 18.9,
+      "files": {
+        "model": "ERA_NOZH.glb",
+        "sha256": "c96aecf2451fcde8e44111d57ffc27e5816f107513c6e8432841655f176e4f91",
+        "bytes": 3843504
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 12128,
+          "bounds_min": [
+            -0.272,
+            -0.1419,
+            -0.0456
+          ],
+          "bounds_max": [
+            0.272,
+            0.142,
+            0.039
+          ]
+        },
+        "Spent": {
+          "tris": 2518,
+          "bounds_min": [
+            -0.263,
+            -0.137,
+            -0.0428
+          ],
+          "bounds_max": [
+            0.2671,
+            0.137,
+            0.0289
+          ]
+        },
+        "Trace": {
+          "tris": 576,
+          "bounds_min": [
+            -0.2719,
+            -0.142,
+            -0.046
+          ],
+          "bounds_max": [
+            0.2719,
+            0.142,
+            0.0455
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_FY5",
+      "name": "反应5（FY-5）",
+      "size_m": [
+        0.54,
+        0.32,
+        0.125
+      ],
+      "mass_kg": 24.2,
+      "files": {
+        "model": "ERA_FY5.glb",
+        "sha256": "255b6c171a30e93a7b43256cfd58806feae112be7a73650bff6b744a3a6f2fa8",
+        "bytes": 3860488
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 12290,
+          "bounds_min": [
+            -0.267,
+            -0.1569,
+            -0.0621
+          ],
+          "bounds_max": [
+            0.267,
+            0.157,
+            0.0554
+          ]
+        },
+        "Spent": {
+          "tris": 2694,
+          "bounds_min": [
+            -0.258,
+            -0.1514,
+            -0.0585
+          ],
+          "bounds_max": [
+            0.2613,
+            0.1514,
+            0.044
+          ]
+        },
+        "Trace": {
+          "tris": 536,
+          "bounds_min": [
+            -0.267,
+            -0.157,
+            -0.0625
+          ],
+          "bounds_max": [
+            0.267,
+            0.157,
+            0.0619
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_BLAZER",
+      "name": "Blazer（主动反应装甲块）",
+      "size_m": [
+        0.273,
+        0.263,
+        0.145
+      ],
+      "mass_kg": 4.6,
+      "files": {
+        "model": "ERA_BLAZER.glb",
+        "sha256": "b6fdd9bc1a5fcbc5e6bb2deaa01998289ccc7f1aae3d91d5070c197881620ded",
+        "bytes": 2824340
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 1396,
+          "bounds_min": [
+            -0.1335,
+            -0.1285,
+            -0.0721
+          ],
+          "bounds_max": [
+            0.1334,
+            0.1285,
+            0.0655
+          ]
+        },
+        "Spent": {
+          "tris": 2848,
+          "bounds_min": [
+            -0.1289,
+            -0.1241,
+            -0.0685
+          ],
+          "bounds_max": [
+            0.1289,
+            0.1241,
+            0.0432
+          ]
+        },
+        "Trace": {
+          "tris": 552,
+          "bounds_min": [
+            -0.1335,
+            -0.1285,
+            -0.0725
+          ],
+          "bounds_max": [
+            0.1335,
+            0.1285,
+            0.0718
+          ]
+        }
+      },
+      "materials": 6,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_BLAZER_TWIN",
+      "name": "Blazer 双联反应装甲块",
+      "size_m": [
+        0.487,
+        0.283,
+        0.104
+      ],
+      "mass_kg": 8.0,
+      "files": {
+        "model": "ERA_BLAZER_TWIN.glb",
+        "sha256": "7452ea39e509d7f0fce1383a3f12d2b3b62c6dac389e9f0c149b6078e0af07e2",
+        "bytes": 3512728
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 4780,
+          "bounds_min": [
+            -0.2405,
+            -0.1385,
+            -0.0516
+          ],
+          "bounds_max": [
+            0.2405,
+            0.1385,
+            0.0463
+          ]
+        },
+        "Spent": {
+          "tris": 2632,
+          "bounds_min": [
+            -0.2405,
+            -0.1336,
+            -0.0483
+          ],
+          "bounds_max": [
+            0.2315,
+            0.1336,
+            0.032
+          ]
+        },
+        "Trace": {
+          "tris": 520,
+          "bounds_min": [
+            -0.2405,
+            -0.1385,
+            -0.052
+          ],
+          "bounds_max": [
+            0.2405,
+            0.1385,
+            0.0515
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_RLK_T90M",
+      "name": "Relikt（T-90M 炮塔瓦片）",
+      "size_m": [
+        0.408,
+        0.28,
+        0.158
+      ],
+      "mass_kg": 19.0,
+      "files": {
+        "model": "ERA_RLK_T90M.glb",
+        "sha256": "fc3aa76d299355f26662a49d96d6c6e22fc200737ccf386e0ebc20267fd6a4a9",
+        "bytes": 3470532
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 3782,
+          "bounds_min": [
+            -0.201,
+            -0.137,
+            -0.0785
+          ],
+          "bounds_max": [
+            0.201,
+            0.137,
+            0.072
+          ]
+        },
+        "Spent": {
+          "tris": 2798,
+          "bounds_min": [
+            -0.1935,
+            -0.1322,
+            -0.075
+          ],
+          "bounds_max": [
+            0.2009,
+            0.1322,
+            0.0496
+          ]
+        },
+        "Trace": {
+          "tris": 560,
+          "bounds_min": [
+            -0.201,
+            -0.137,
+            -0.079
+          ],
+          "bounds_max": [
+            0.201,
+            0.137,
+            0.0782
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_RLK_PANEL",
+      "name": "Relikt（BMPT 侧裙瓦片）",
+      "size_m": [
+        0.599,
+        0.265,
+        0.172
+      ],
+      "mass_kg": 19.5,
+      "files": {
+        "model": "ERA_RLK_PANEL.glb",
+        "sha256": "f2427f9af7b85c95ca1473470b0d2553f5677cc868fca9a76db1df0d5d60b096",
+        "bytes": 3781264
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 10742,
+          "bounds_min": [
+            -0.2965,
+            -0.1295,
+            -0.0856
+          ],
+          "bounds_max": [
+            0.2965,
+            0.1295,
+            0.079
+          ]
+        },
+        "Spent": {
+          "tris": 2718,
+          "bounds_min": [
+            -0.2875,
+            -0.125,
+            -0.082
+          ],
+          "bounds_max": [
+            0.2875,
+            0.125,
+            0.0549
+          ]
+        },
+        "Trace": {
+          "tris": 576,
+          "bounds_min": [
+            -0.2965,
+            -0.1295,
+            -0.086
+          ],
+          "bounds_max": [
+            0.2965,
+            0.1295,
+            0.0851
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    },
+    {
+      "asset_id": "ERA_FY4",
+      "name": "反应4（FY-4）",
+      "size_m": [
+        0.422,
+        0.202,
+        0.239
+      ],
+      "mass_kg": 21.0,
+      "files": {
+        "model": "ERA_FY4.glb",
+        "sha256": "b626f08aa1050982a5cc54a88fd70c3fe77aeb5afb7741a358b77b67431859d9",
+        "bytes": 3669288
+      },
+      "nodes": {
+        "Exterior": {
+          "tris": 8228,
+          "bounds_min": [
+            -0.208,
+            -0.098,
+            -0.1191
+          ],
+          "bounds_max": [
+            0.208,
+            0.098,
+            0.1134
+          ]
+        },
+        "Spent": {
+          "tris": 2654,
+          "bounds_min": [
+            -0.2045,
+            -0.0948,
+            -0.1155
+          ],
+          "bounds_max": [
+            0.2002,
+            0.0948,
+            0.0825
+          ]
+        },
+        "Trace": {
+          "tris": 504,
+          "bounds_min": [
+            -0.208,
+            -0.098,
+            -0.1195
+          ],
+          "bounds_max": [
+            0.208,
+            0.098,
+            0.1183
+          ]
+        }
+      },
+      "materials": 7,
+      "extensions": []
+    }
+  ]
+}
