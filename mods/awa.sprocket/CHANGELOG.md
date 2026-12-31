@@ -4,5 +4,9 @@
 
 ### Added
 
-- feat(converter): import exterior armour face conversion core and hit-model loader
-- docs(repo): add MIT license, usage README, and flow documentation
+- feat(converter): import Sprocket blueprint to ArmorCreation v34 design converter
+- docs(repo): add build, usage, and flow documentation
+
+### Removed
+
+- refactor(converter): remove War Thunder hit-model converter
