@@ -23,6 +23,7 @@
 
 - [awa.armor 使用说明](mods/awa.armor/awa.armor-0.1.0-README.md)
 - [awa.armor 更新日志](mods/awa.armor/awa.armor-0.1.0-CHANGELOG.md)
+- [awa.armor 打包源](mods/awa.armor/mod/)
 - [awa.partexpansion 使用说明](mods/awa.partexpansion/awa.partexpansion-0.1.0-README.md)
 - [awa.partexpansion 更新日志](mods/awa.partexpansion/awa.partexpansion-0.1.0-CHANGELOG.md)
 - [awa.partexpansionplus 使用说明](mods/awa.partexpansionplus/awa.partexpansionplus-0.1.0-README.md)
