@@ -21,6 +21,8 @@
 
 ## 模组文档
 
+模组开发文档（在线）：<https://biancaoawa.github.io/ArmorCreation-Modding-Docs/>
+
 - [awa.armor 使用说明](mods/awa.armor/awa.armor-0.2.1-README.md)
 - [awa.armor 更新日志](mods/awa.armor/awa.armor-0.2.1-CHANGELOG.md)
 - [awa.armor 打包源](mods/awa.armor/mod/)
